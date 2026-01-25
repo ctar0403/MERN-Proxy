@@ -63,15 +63,27 @@ router.post('/login', async (req, res) => {
   }
 });
 
-// Google authentication route
-router.get(
-  '/google',
-  passport.authenticate('google', { scope: ['profile', 'email'] })
-);
+// Google authentication route - only available if credentials are configured
+router.get('/google', (req, res) => {
+  if (!configs.googleAuthClientId || !configs.googleAuthClientSecret) {
+    return res.status(503).json({
+      error: 'Google OAuth is not configured. Please provide GOOGLE_AUTH_CLIENT_ID and GOOGLE_AUTH_CLIENT_SECRET.'
+    });
+  }
+  passport.authenticate('google', { scope: ['profile', 'email'] })(req, res);
+});
 
 // Google callback route
 router.get(
   '/google/callback',
+  (req, res, next) => {
+    if (!configs.googleAuthClientId || !configs.googleAuthClientSecret) {
+      return res.status(503).json({
+        error: 'Google OAuth is not configured.'
+      });
+    }
+    next();
+  },
   passport.authenticate('google', { session: false, failureRedirect: '/' }),
   (req, res) => {
     // Successful authentication, send a token
