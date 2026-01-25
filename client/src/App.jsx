@@ -35,6 +35,27 @@ function App() {
 
   return (
     <div className="bg-fafafa">
+      {/* Navigation Header */}
+      <header className="header">
+        <div className="header-container">
+          <div className="header-left">
+            <div className="logo">
+              <span className="logo-text">Freelancer</span>
+            </div>
+            <nav className="header-nav">
+              <a href="#" className="nav-link">Hire Freelancers</a>
+              <a href="#" className="nav-link">Find Work</a>
+              <a href="#" className="nav-link">Solutions</a>
+            </nav>
+          </div>
+          <div className="header-right">
+            <a href="#" className="nav-link">Log In</a>
+            <a href="#" className="nav-link">Sign Up</a>
+            <button className="btn-post-project">Post a Project</button>
+          </div>
+        </div>
+      </header>
+
       {/* Hero Section */}
       <section className="hero-section">
         <div className="hero-carousel-container">
