@@ -107,21 +107,21 @@ function App() {
         </div>
       </section>
 
-      {/* Stats Section */}
-      <section className="stats-section">
+      {/* Contact Section */}
+      <section className="contact-section">
         <div className="container">
-          <div className="stats-grid">
-            <div className="stat-item">
-              <p className="stat-number">86,402,795</p>
-              <p className="stat-label">Registered Users</p>
+          <div className="contact-grid">
+            <div className="contact-item">
+              <p className="contact-number">86,402,795</p>
+              <p className="contact-label">Registered Users</p>
             </div>
-            <div className="stat-item">
-              <p className="stat-number">25,361,826</p>
-              <p className="stat-label">Total Jobs Posted</p>
+            <div className="contact-item">
+              <p className="contact-number">25,361,826</p>
+              <p className="contact-label">Total Jobs Posted</p>
             </div>
-            <div className="stat-item stat-info">
-              <p className="stat-copyright">Freelancer ® is a registered Trademark of Freelancer Technology Pty Limited (ACN 142 189 759)</p>
-              <p className="stat-copyright">Copyright © 2026 Freelancer Technology Pty Limited (ACN 142 189 759)</p>
+            <div className="contact-item contact-info">
+              <p className="contact-copyright">Freelancer ® is a registered Trademark of Freelancer Technology Pty Limited (ACN 142 189 759)</p>
+              <p className="contact-copyright">Copyright © 2026 Freelancer Technology Pty Limited (ACN 142 189 759)</p>
             </div>
           </div>
         </div>
