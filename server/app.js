@@ -1,6 +1,7 @@
 require('dotenv').config();
 const express = require('express');
 const mongoose = require('mongoose');
+const path = require('path');
 require('./passport/passport');
 const passport = require('passport');
 const configs = require('./configs');
@@ -25,6 +26,14 @@ if (configs.dbURL) {
 }
 
 app.use('/auth', require('./routes/auth'));
+
+// Serve React static files
+app.use(express.static(path.join(__dirname, '../client/dist')));
+
+// Catch-all route to serve index.html for React Router
+app.get('*', (req, res) => {
+  res.sendFile(path.join(__dirname, '../client/dist/index.html'));
+});
 
 // Start the server
 app.listen(port, () => {
