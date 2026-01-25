@@ -657,6 +657,30 @@ body {
     font-size: 12px;
   }
 
+  .stats-grid {
+    flex-direction: column;
+  }
+
+  .stat-item {
+    border-bottom: 1px solid rgb(35, 42, 53);
+    padding: 16px 12px;
+  }
+
+  .stat-item:last-child {
+    border-bottom: none;
+  }
+
+  .footer-col {
+    flex-basis: 50%;
+    max-width: 50%;
+    margin-bottom: 16px;
+  }
+
+  .footer-col-apps {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+
   .hero-title {
     font-size: 36px;
     line-height: 43px;
