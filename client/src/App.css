@@ -382,14 +382,14 @@ body {
   line-height: 1.6;
 }
 
-/* Stats Section */
-.stats-section {
+/* Contact Section */
+.contact-section {
   background-color: var(--dark-bg);
   padding: 32px 16px;
   border-top: 1px solid rgb(35, 42, 53);
 }
 
-.stats-grid {
+.contact-grid {
   display: flex;
   flex-wrap: wrap;
   gap: 0;
@@ -397,13 +397,13 @@ body {
   margin: 0 auto;
 }
 
-.stat-item {
+.contact-item {
   flex: 1;
   min-width: 200px;
   padding: 24px 12px;
 }
 
-.stat-number {
+.contact-number {
   color: var(--light-text);
   font-size: 15px;
   font-weight: 700;
@@ -412,21 +412,21 @@ body {
   margin-bottom: 0;
 }
 
-.stat-label {
+.contact-label {
   color: var(--light-text);
   font-size: 14px;
   line-height: 20px;
   margin: 0;
 }
 
-.stat-info {
+.contact-info {
   flex: 2;
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
-.stat-copyright {
+.contact-copyright {
   color: var(--light-text);
   font-size: 11px;
   line-height: 16px;
