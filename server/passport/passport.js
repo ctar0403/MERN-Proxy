@@ -14,37 +14,37 @@ passport.deserializeUser((id, done) => {
   });
 });
 
-// Use GoogleStrategy for OAuth 2.0 authentication
-passport.use(
-  new GoogleStrategy(
-    {
-      clientID: configs.googleAuthClientId,
-      clientSecret: configs.googleAuthClientSecret,
-      callbackURL: configs.googleAuthServerCallbackURL, // Update with your callback URL
-    },
-    async (accessToken, refreshToken, profile, done) => {
-      try {
-        // Check if the user already exists in the database
-        let user = await User.findOne({ googleId: profile.id });
+// Use GoogleStrategy for OAuth 2.0 authentication - only if credentials are provided
+if (configs.googleAuthClientId && configs.googleAuthClientSecret) {
+  passport.use(
+    new GoogleStrategy(
+      {
+        clientID: configs.googleAuthClientId,
+        clientSecret: configs.googleAuthClientSecret,
+        callbackURL: configs.googleAuthServerCallbackURL,
+      },
+      async (accessToken, refreshToken, profile, done) => {
+        try {
+          // Check if the user already exists in the database
+          let user = await User.findOne({ googleId: profile.id });
 
-        // console.log('profile: ', profile.emails.value);
+          if (!user) {
+            // If not, create a new user
+            user = new User({
+              email: profile.emails[0].value,
+              username: profile.displayName,
+              googleId: profile.id,
+              profilePicture: profile.photos[0].value,
+            });
 
-        if (!user) {
-          // If not, create a new user
-          user = new User({
-            email: profile.emails[0].value,
-            username: profile.displayName,
-            googleId: profile.id,
-            profilePicture: profile.photos[0].value,
-          });
+            await user.save();
+          }
 
-          await user.save();
+          return done(null, user);
+        } catch (error) {
+          return done(error, null);
         }
-
-        return done(null, user);
-      } catch (error) {
-        return done(error, null);
       }
-    }
-  )
-);
+    )
+  );
+}
