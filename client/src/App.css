@@ -556,16 +556,16 @@ body {
 
 /* Responsive Design */
 @media (max-width: 768px) {
-  .stats-grid {
+  .contact-grid {
     flex-direction: column;
   }
 
-  .stat-item {
+  .contact-item {
     border-bottom: 1px solid rgb(35, 42, 53);
     padding: 16px 12px;
   }
 
-  .stat-item:last-child {
+  .contact-item:last-child {
     border-bottom: none;
   }
 
