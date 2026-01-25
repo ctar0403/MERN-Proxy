@@ -128,41 +128,106 @@ function App() {
         </div>
       </section>
 
+      {/* Stats Section */}
+      <section className="stats-section">
+        <div className="container">
+          <div className="stats-grid">
+            <div className="stat-item">
+              <p className="stat-number">86,402,795</p>
+              <p className="stat-label">Registered Users</p>
+            </div>
+            <div className="stat-item">
+              <p className="stat-number">25,361,826</p>
+              <p className="stat-label">Total Jobs Posted</p>
+            </div>
+            <div className="stat-item stat-info">
+              <p className="stat-copyright">Freelancer ® is a registered Trademark of Freelancer Technology Pty Limited (ACN 142 189 759)</p>
+              <p className="stat-copyright">Copyright © 2026 Freelancer Technology Pty Limited (ACN 142 189 759)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Footer */}
       <footer className="footer">
         <div className="container">
-          <div className="footer-grid">
-            <div>
-              <h3>Freelancer</h3>
-              <p>Connect with top freelancers worldwide</p>
+          <div className="footer-content">
+            <div className="footer-col footer-col-first">
+              <div className="footer-logo-section">
+                <h4 className="footer-logo">Freelancer</h4>
+              </div>
+              <div className="footer-info">
+                <a href="#" className="footer-link">US (International) / English</a>
+                <a href="#">Help & Support</a>
+                <a href="#">Accessibility</a>
+              </div>
             </div>
-            <div>
-              <h4>For Clients</h4>
-              <ul>
-                <li><a href="#">Post a Job</a></li>
-                <li><a href="#">Browse Freelancers</a></li>
+            <div className="footer-col">
+              <p className="footer-heading">Freelancer</p>
+              <ul className="footer-list">
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Contests</a></li>
+                <li><a href="#">Freelancers</a></li>
+                <li><a href="#">Enterprise</a></li>
+                <li><a href="#">Innovation Challenges</a></li>
+                <li><a href="#">AI Development</a></li>
+                <li><a href="#">Membership</a></li>
+                <li><a href="#">Preferred Freelancer Program</a></li>
+                <li><a href="#">Project Management</a></li>
+                <li><a href="#">Local Jobs</a></li>
+                <li><a href="#">Photo Anywhere</a></li>
+                <li><a href="#">Showcase</a></li>
+                <li><a href="#">API for Developers</a></li>
+                <li><a href="#">Get Verified</a></li>
               </ul>
             </div>
-            <div>
-              <h4>For Freelancers</h4>
-              <ul>
-                <li><a href="#">Find Jobs</a></li>
-                <li><a href="#">My Profile</a></li>
+            <div className="footer-col">
+              <p className="footer-heading">About</p>
+              <ul className="footer-list">
+                <li><a href="#">About us</a></li>
+                <li><a href="#">How it Works</a></li>
+                <li><a href="#">Security</a></li>
+                <li><a href="#">Investor</a></li>
+                <li><a href="#">Sitemap</a></li>
+                <li><a href="#">Stories</a></li>
+                <li><a href="#">News</a></li>
+                <li><a href="#">Team</a></li>
+                <li><a href="#">Awards</a></li>
+                <li><a href="#">Press Releases</a></li>
+                <li><a href="#">Careers</a></li>
               </ul>
             </div>
-            <div>
-              <h4>Company</h4>
-              <ul>
-                <li><a href="#">About Us</a></li>
-                <li><a href="#">Contact</a></li>
+            <div className="footer-col">
+              <p className="footer-heading">Terms</p>
+              <ul className="footer-list">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms and Conditions</a></li>
+                <li><a href="#">Copyright Policy</a></li>
+                <li><a href="#">Code of Conduct</a></li>
+                <li><a href="#">Fees and Charges</a></li>
               </ul>
             </div>
-          </div>
-          <div className="footer-bottom">
-            <p>&copy; 2024 Freelancer. All rights reserved.</p>
-            <div className="footer-links">
-              <a href="#">Privacy Policy</a>
-              <a href="#">Terms of Service</a>
+            <div className="footer-col">
+              <p className="footer-heading">Partners</p>
+              <ul className="footer-list">
+                <li><a href="#">Escrow.com</a></li>
+                <li><a href="#">Loadshift</a></li>
+                <li><a href="#">Warrior Forum</a></li>
+              </ul>
+            </div>
+            <div className="footer-col footer-col-apps">
+              <p className="footer-heading">Apps</p>
+              <div className="footer-apps">
+                <a href="#" className="app-link">App Store</a>
+                <a href="#" className="app-link">Google Play</a>
+              </div>
+              <div className="social-links">
+                <a href="#" className="social-link">Facebook</a>
+                <a href="#" className="social-link">X</a>
+                <a href="#" className="social-link">YouTube</a>
+                <a href="#" className="social-link">Instagram</a>
+              </div>
             </div>
           </div>
         </div>
