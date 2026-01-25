@@ -518,7 +518,8 @@ body {
 .footer {
   background-color: var(--dark-bg);
   color: var(--light-text);
-  padding: 32px 16px;
+  padding: 64px 16px;
+  margin-top: 80px;
 }
 
 .footer-content {
